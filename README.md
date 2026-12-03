@@ -12,8 +12,6 @@ Your webcam watches your hand. You spell words to the beat, one letter at a time
   <img src="docs/results.png" alt="Results: an A grade, the score, the letters to practise, and the words signed without a miss set as a poster" width="49%">
 </p>
 
-<p align="center"><sub>Rendered by the game itself over a frame from a play session, with the hand tracked live from that frame.</sub></p>
-
 ## What it is
 
 Apps like Duolingo work well for spoken languages but leave out visual ones like American Sign Language. ASLGAME is a rhythm game for fingerspelling: a target handshape appears over your hand, a fuse of ink burns down around it, and you sign the letter before the fuse runs out. Keep a streak going and the screen heats up from two inks to three.
