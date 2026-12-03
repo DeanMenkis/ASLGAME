@@ -4,7 +4,7 @@
 Your webcam watches your hand. You spell words to the beat, one letter at a time.</p>
 
 <p align="center">
-  <img src="docs/play.png" alt="Play: the camera printed in blue and red ink, a fuse ring around the player's hand signing L, the target handshape lit yellow over it, and the words set in type blocks along the bottom" width="100%">
+  <img src="docs/play.gif" alt="Play: spelling PALS. The camera is printed in ink, a fuse ring burns around the player's hand, and each letter lights the target handshape yellow as it lands" width="100%">
 </p>
 
 <p align="center">
